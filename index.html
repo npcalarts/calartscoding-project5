@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Surf GPS</title>
+<meta name="claude:search" content="Surf GPS: a flat matte plastic GPS unit in the center of the page with a blue cartoon face logo and a destination field. Five pages: surf, tide, wind and weather, sun, position. A cartoon angry gray seal with whiskers occasionally leaps out of the water, hangs on the GPS and glares, and blue rain falls now and then. Drag the sun on the SUN page to change the sky from day to peach dusk to dark. The whole page background is a blue gradient wave that rises and falls with the tide, with a flat ruler on the side that reads the wave height in feet. Search a beach for estimated conditions. Click the LOOK UPSET sticker for a 10 second waltz.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta name="theme-color" content="#004CFC">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;800&display=swap">
+<style>
+:root{color-scheme:light;--face:#97978b;--ink:#26261f;--blue:#1f4ef5;--pink:#f27a82;--paper:#eae9e8;--line:#2b2b26;
+--hd:'Inter Tight','Helvetica Neue',Helvetica,Arial,sans-serif;
+--grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .5 0 0 0 -.12'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+--logo:url(data:image/png;base64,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)}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;overflow:hidden;background:var(--paper);color:var(--ink);font-family:var(--hd);font-weight:800}
+canvas#c{position:fixed;inset:0;width:100%;height:100%}
+.stage{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;padding:12px;pointer-events:none}
+button{font:inherit;cursor:pointer}
+/* ---- the GPS: flat matte plastic, centered ---- */
+.gpsbox{--k:1;width:calc(460px*var(--k));height:calc(312px*var(--k));flex:none}
+.gps{position:relative;width:460px;height:312px;transform:scale(var(--k));transform-origin:0 0;pointer-events:auto;border-radius:10px;background:var(--face) var(--grain);border:2px solid var(--line);box-shadow:inset 2px 2px 0 rgba(255,255,255,.28),inset -3px -3px 0 rgba(0,0,0,.22),8px 10px 0 rgba(0,0,0,.22)}
+.logo{display:block;background:var(--logo) center/contain no-repeat}
+.strip{position:absolute;left:14px;top:8px;display:flex;align-items:center;gap:8px;font-size:17px;letter-spacing:-.01em}
+.logo.sm{width:32px;height:27px}
+.tag{position:absolute;left:286px;top:0;width:66px;height:36px;background:var(--blue);color:#fff;text-align:center;font-size:8px;line-height:1.15;padding-top:3px;letter-spacing:.05em}
+.tag b{display:block;font-size:16px;line-height:1}
+.lcdw{position:absolute;left:16px;top:44px;width:264px;background:#171814;border:3px solid var(--line);box-shadow:inset 0 0 0 2px #4a4a42}
+#lcd{display:block;width:100%;aspect-ratio:8/5;cursor:pointer;touch-action:none}
+.tabs{position:absolute;left:290px;top:44px;width:62px;display:flex;flex-direction:column;gap:6px}
+.tab,.arr{background:linear-gradient(#f6f6f0,#bdbdb0 55%,#d4d4c8);color:var(--ink);border:2px solid var(--line);letter-spacing:.05em}
+.tab.on{background:var(--blue);color:#fff}
+.tab{height:29px;border-radius:15px;font-size:11px;padding:0}
+.ctrl{position:absolute;left:16px;top:220px;display:flex;align-items:center;gap:7px;font-size:11px;letter-spacing:.06em}
+.arr{width:30px;height:24px;border-radius:4px;font-size:11px;padding:0}
+.sticker{position:absolute;white-space:nowrap;left:176px;top:222px;background:var(--pink);color:#111;border-radius:50%/60%;padding:5px 14px;font-size:13px;font-style:italic;letter-spacing:-.02em;transform:rotate(-7deg);box-shadow:2px 2px 0 rgba(0,0,0,.28)}
+/* destination field, built into the bottom of the GPS */
+.dest{position:absolute;left:16px;top:258px;width:336px;display:flex;align-items:center;gap:7px;margin:0}
+.dest label{font-size:11px;letter-spacing:.1em;white-space:nowrap}
+.dest input{flex:1;min-width:0;font:700 14px var(--hd);background:var(--paper);color:var(--ink);border:2px solid var(--line);border-radius:3px;padding:3px 8px;outline:0;box-shadow:inset 1px 1px 0 rgba(0,0,0,.25)}
+.dest input:focus{box-shadow:0 0 0 3px var(--blue)}
+#go{font:800 13px var(--hd);background:var(--blue);color:#fff;border:2px solid var(--line);border-radius:3px;padding:3px 12px;letter-spacing:.06em}
+#go:disabled{opacity:.5}
+.fine{position:absolute;left:16px;top:295px;width:336px;font-size:7px;line-height:1;letter-spacing:.07em;opacity:.8}
+.fine.msg{font-size:10px;color:var(--blue);opacity:1}
+.divider{position:absolute;left:362px;top:12px;bottom:12px;width:2px;background:rgba(0,0,0,.35);box-shadow:1px 0 0 rgba(255,255,255,.25)}
+.logo.big{position:absolute;left:372px;top:22px;width:82px;height:70px}
+.bigtext{position:absolute;left:374px;top:106px;font-size:30px;line-height:.92;color:var(--blue);letter-spacing:-.04em}
+.barcode{position:absolute;left:374px;top:232px;width:80px;height:44px;background:repeating-linear-gradient(90deg,var(--ink) 0 2px,transparent 2px 4px,var(--ink) 4px 5px,transparent 5px 8px,var(--ink) 8px 11px,transparent 11px 13px)}
+.mini{position:absolute;left:374px;top:282px;font-size:7px;letter-spacing:.07em}
+</style></head>
+<body>
+<canvas id="c" aria-label="Blue wave background that rises and falls with the tide"></canvas>
+<canvas id="sealc" aria-hidden="true" style="position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:5"></canvas>
+<div class="stage"><div class="gpsbox"><div class="gps" id="gps">
+ <div class="strip"><i class="logo sm"></i>SURF GPS</div>
+ <div class="lcdw"><canvas id="lcd" aria-label="GPS display"></canvas></div>
+ <div class="tabs" id="tabs"></div>
+ <div class="ctrl"><button class="arr" id="pl" aria-label="Previous page">&#9664;</button><button class="arr" id="pn" aria-label="Next page">&#9654;</button></div>
+ <div class="sticker" id="src">LOOK UPSET</div>
+ <form id="f" class="dest"><label for="q">DESTINATION</label><input id="q" placeholder="beach or area…" autocomplete="off"><button id="go">GO</button></form>
+ <div class="fine" id="fine">ESTIMATED · NOT LIVE · CHECK A BUOY BEFORE PADDLING OUT</div>
+ <div class="divider"></div>
+ <i class="logo big"></i><div class="bigtext">SURF<br>GPS</div><div class="barcode"></div><div class="mini" id="code">SRF-0000</div>
+</div></div></div>
+<script>
+const $=id=>document.getElementById(id);
+const lerp=(a,b,f)=>a+(b-a)*f,mix=(A,B,f)=>A.map((v,i)=>lerp(v,B[i],f)),clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+let D={name:'Malibu, CA',tz:'America/Los_Angeles',lat:34.03,lon:-118.68,sr:405,ss:1010,w:[2,3],per:12,dir:'WNW',mph:6,wdir:'NE',air:66,water:62,est:false,
+ tides:[{t:'low',min:-300,ft:.5},{t:'high',min:30,ft:5},{t:'low',min:400,ft:.8},{t:'high',min:775,ft:4.7},{t:'low',min:1140,ft:.2},{t:'high',min:1470,ft:5.2}]};
+let ovr=D.sr;   // the clock. null = real time at the destination. The page starts at sunrise, then the clock runs.
+const CLOCK_SPEED=1;   // 1 = the clock runs in real time. 60 = one hour passes every minute (time-lapse). 0 = stopped.
+// the sky follows the clock. f = where the sun is on its arc: 0 = sunrise, 0.5 = noon, 1 = sunset, a bit past either end = night.
+function liveSunF(m){
+ if(m>=D.sr&&m<=D.ss)return (m-D.sr)/(D.ss-D.sr);
+ if(m>D.ss)return 1+Math.min(1,(m-D.ss)/90)*.14;
+ return -Math.min(1,(D.sr-m)/90)*.14}
+const curSunF=()=>liveSunF(curMin());
+// the opposite: where the sun is on its arc -> what time it is
+function minFromF(f){if(f>=0&&f<=1)return D.sr+f*(D.ss-D.sr);return f>1?D.ss+(f-1)/.14*90:D.sr+f/.14*90}
+// muted sky colors: [top, bottom]
+const SKY_DAY=[[234,233,232],[207,207,195]],SKY_PEACH=[[230,200,184],[244,176,136]],SKY_NIGHT=[[0,0,0],[0,0,0]];
+function skyAt(f){
+ const g=Math.abs(f-.5)*2,sm=u=>u*u*(3-2*u),pair=(A,B,u)=>[mix(A[0],B[0],u),mix(A[1],B[1],u)];
+ if(g<.5)return SKY_DAY;
+ if(g<1)return pair(SKY_DAY,SKY_PEACH,sm((g-.5)/.5));
+ return pair(SKY_PEACH,SKY_NIGHT,sm(Math.min(1,(g-1)/.28)))}
+function curMin(){return ovr!=null?ovr:realMin()}   // the clock: the dragged time, or real time
+function realMin(){   // real time at the destination (used for the tide)
+ try{const p=new Intl.DateTimeFormat('en-US',{timeZone:D.tz,hour:'numeric',minute:'numeric',second:'numeric',hourCycle:'h23'}).formatToParts(new Date());
+  const g=t=>+p.find(x=>x.type===t).value;return(g('hour')%24)*60+g('minute')+g('second')/60}
+ catch(e){const d=new Date();return d.getHours()*60+d.getMinutes()+d.getSeconds()/60}
+}
+function tideAt(m){const ev=D.tides;
+ if(m<=ev[0].min)return ev[0].ft;if(m>=ev[ev.length-1].min)return ev[ev.length-1].ft;
+ for(let i=0;i<ev.length-1;i++){const a=ev[i],b=ev[i+1];if(m<=b.min)return a.ft+(b.ft-a.ft)*(1-Math.cos(Math.PI*(m-a.min)/(b.min-a.min)))/2}}
+function tideState(m){
+ const ev=D.tides,hi=Math.max(...ev.map(e=>e.ft)),lo=Math.min(...ev.map(e=>e.ft)),ft=tideAt(m),nxt=ev.find(e=>e.min>m);
+ const nx=t=>{const e=ev.find(e=>e.t===t&&e.min>m);return e?e.min:null};
+ return{ft,hi,lo,rising:nxt?nxt.t==='high':ev[ev.length-1].t==='low',lvl:hi>lo?clamp((ft-lo)/(hi-lo),0,1):.5,nh:nx('high'),nl:nx('low')};
+}
+const fmt=min=>{if(min==null)return'--';min=((Math.round(min)%1440)+1440)%1440;const h=Math.floor(min/60);return((h+11)%12+1)+':'+String(min%60).padStart(2,'0')+(h<12?' AM':' PM')};
+const DIRS={N:0,NNE:22.5,NE:45,ENE:67.5,E:90,ESE:112.5,SE:135,SSE:157.5,S:180,SSW:202.5,SW:225,WSW:247.5,W:270,WNW:292.5,NW:315,NNW:337.5};
+const deg=d=>DIRS[String(d||'').toUpperCase()]||0;
+const dm=(v,p,n)=>{const a=Math.abs(v),d=Math.floor(a);return d+'°'+String(Math.min(59,Math.round((a-d)*60))).padStart(2,'0')+'′'+(v>=0?p:n)};
+
+// ---------- GPS unit ----------
+const PAGES=[{n:'SURF',s:'Waves'},{n:'TIDE',s:'Tide'},{n:'WIND',s:'Weather'},{n:'SUN',s:'Daylight'},{n:'GPS',s:'Position'}];
+let page=0,auto=true,lastUser=0,tickN=0;
+const lcd=$('lcd'),g2=lcd.getContext('2d');lcd.width=640;lcd.height=400;
+const FF='"Inter Tight","Helvetica Neue",Arial,sans-serif';
+function tx(s,x,y,sz,fill,al,stroke){g2.font='800 '+sz+'px '+FF;g2.textAlign=al||'left';g2.lineJoin='round';
+ if(stroke!==false){g2.lineWidth=sz>30?6:3.5;g2.strokeStyle=stroke||'#06304a';g2.strokeText(s,x,y)}g2.fillStyle=fill||'#fff';g2.fillText(s,x,y);return g2.measureText(s).width}
+function compass(cx,cy,r,d,col,lab){g2.strokeStyle='#b4b4a4';g2.lineWidth=1.5;g2.beginPath();g2.arc(cx,cy,r,0,7);g2.stroke();
+ for(let i=0;i<16;i++){const a=i*Math.PI/8,l=i%4?3:6;g2.beginPath();g2.moveTo(cx+Math.sin(a)*r,cy-Math.cos(a)*r);g2.lineTo(cx+Math.sin(a)*(r-l),cy-Math.cos(a)*(r-l));g2.stroke()}
+ tx('N',cx,cy-r-3,11,'#f27a82','center',false);
+ const a=d*Math.PI/180,sx=Math.sin(a),sy=-Math.cos(a),px=cx+sx*r*.82,py=cy+sy*r*.82,tx2=cx+sx*r*.1,ty2=cy+sy*r*.1;
+ g2.strokeStyle=g2.fillStyle=col;g2.lineWidth=4;g2.lineCap='round';g2.beginPath();g2.moveTo(px,py);g2.lineTo(tx2,ty2);g2.stroke();
+ g2.beginPath();g2.moveTo(tx2,ty2);g2.lineTo(tx2+sx*-0+(-sy)*7+sx*10,ty2+sy*10+sx*7);g2.lineTo(tx2+(sy)*7+sx*10,ty2+sy*10-sx*7);g2.closePath();g2.fill();
+ if(lab)tx(lab,cx,cy+r+14,11,'#b4b4a4','center',false)}
+let sunBall=null,sunDim=false;
+function drawLCD(){
+ if(DANCE.on)return;   // the dance has the screen
+ const m=curMin(),rm=realMin(),ts=tideState(rm);sunBall=null;
+ g2.setTransform(2,0,0,2,0,0);
+ let g=g2.createLinearGradient(0,0,0,200);g.addColorStop(0,'#23241f');g.addColorStop(1,'#171814');g2.fillStyle=g;g2.fillRect(0,0,320,200);
+ g2.strokeStyle='rgba(255,255,255,.07)';g2.lineWidth=1;g2.beginPath();for(let x=0;x<=320;x+=20){g2.moveTo(x,22);g2.lineTo(x,184)}for(let y=22;y<=184;y+=20){g2.moveTo(0,y);g2.lineTo(320,y)}g2.stroke();
+ const P=PAGES[page];
+ g=g2.createLinearGradient(0,0,320,0);g.addColorStop(0,'#1f4ef5');g.addColorStop(1,'#1f4ef5');g2.fillStyle=g;g2.fillRect(0,0,320,22);
+ const w0=tx(P.n,24,18,17,'#fff');tx(P.s,w0+38,17,12,'#fff','left','#12307f');tx((page+1)+' / 5',296,17,14,'#f27a82','right','#12307f');
+ const wv=D.w[0]===D.w[1]?String(D.w[0]):D.w[0]+'–'+D.w[1];
+ if(page===0){
+  const w=tx(wv,12,90,wv.length>3?46:58,'#ffffff','left','#1f4ef5');tx('FT',16+w,90,22,'#f27a82');
+  tx('WAVE HEIGHT',12,108,11,'#b4b4a4','left',false);
+  tx('PERIOD',12,132,12,'#b4b4a4','left',false);tx(D.per+' s',78,134,17,'#fff');
+  tx('SWELL',12,153,12,'#b4b4a4','left',false);tx(D.dir,78,155,17,'#fff');
+  compass(262,90,36,deg(D.dir),'#f27a82','SWELL FROM');
+   }else if(page===1){
+  const ev=D.tides,lo=ts.lo,hi=ts.hi,X=mn=>10+mn/1440*300,Y=f=>146-(f-lo)/Math.max(.1,hi-lo)*80;
+  g2.beginPath();g2.moveTo(10,152);for(let mn=0;mn<=1440;mn+=10)g2.lineTo(X(mn),Y(tideAt(mn)));g2.lineTo(310,152);g2.closePath();g2.fillStyle='rgba(77,123,255,.35)';g2.fill();
+  g2.beginPath();for(let mn=0;mn<=1440;mn+=10)mn?g2.lineTo(X(mn),Y(tideAt(mn))):g2.moveTo(10,Y(tideAt(0)));g2.strokeStyle='#f27a82';g2.lineWidth=3;g2.stroke();
+  for(const e of ev)if(e.min>=0&&e.min<=1440){const hi2=e.t==='high';g2.fillStyle='#fff';g2.beginPath();g2.arc(X(e.min),Y(e.ft),3,0,7);g2.fill();tx((hi2?'H ':'L ')+e.ft.toFixed(1),X(e.min),Y(e.ft)+(hi2?-7:15),11,hi2?'#ffffff':'#b4b4a4','center',false)}
+  g2.setLineDash([3,3]);g2.strokeStyle='#fff';g2.lineWidth=1.5;g2.beginPath();g2.moveTo(X(rm),30);g2.lineTo(X(rm),152);g2.stroke();g2.setLineDash([]);
+  g2.fillStyle='#fff';g2.beginPath();g2.arc(X(rm),Y(ts.ft),5,0,7);g2.fill();tx('NOW '+ts.ft.toFixed(1)+' ft',clamp(X(rm),40,280),40,12,'#fff','center','#14140f');
+  [0,6,12,18,24].forEach(h=>tx(h===0||h===24?'12A':h===12?'12P':String(h>12?h-12:h),X(h*60),164,10,'#b4b4a4','center',false));
+  tx('▲ HIGH '+fmt(ts.nh),10,178,12,'#ffffff','left',false);tx('▼ LOW '+fmt(ts.nl),310,178,12,'#b4b4a4','right',false);
+ }else if(page===2){
+  compass(80,96,40,deg(D.wdir),'#f27a82','WIND FROM '+D.wdir);
+  tx(String(D.mph),150,80,42,'#ffffff');tx('MPH',150+g2.measureText(String(D.mph)).width*1+8,80,16,'#f27a82');tx('WIND',150,98,11,'#b4b4a4','left',false);
+  [['AIR TEMP',D.air,126],['WATER TEMP',D.water,154]].forEach(r=>{tx(r[0],150,r[2],11,'#b4b4a4','left',false);g2.fillStyle='rgba(255,255,255,.14)';g2.fillRect(150,r[2]+3,150,10);
+   const gg=g2.createLinearGradient(150,0,300,0);gg.addColorStop(0,'#4d7bff');gg.addColorStop(.6,'#f27a82');gg.addColorStop(1,'#f27a82');g2.fillStyle=gg;g2.fillRect(150,r[2]+3,150*clamp((r[1]-30)/70,0,1),10);tx(r[1]+'°F',300,r[2],14,'#fff','right')});
+ }else if(page===3){
+  const f=curSunF(),day=f>0&&f<1,q=sunPos(clamp(f,0,1));sunBall=[q[0],Math.min(q[1],136)];sunDim=!day;   // at night the dot rests at the end of the arc, dimmer, so it never covers the times
+  g2.strokeStyle='#b4b4a4';g2.lineWidth=1.5;g2.setLineDash([4,4]);g2.beginPath();g2.ellipse(160,138,115,82,0,Math.PI,0);g2.stroke();g2.setLineDash([]);
+  g2.beginPath();g2.moveTo(20,138);g2.lineTo(300,138);g2.stroke();
+  tx('SUNRISE',16,166,10,'#b4b4a4','left',false);tx(fmt(D.sr),16,181,14,'#fff');tx('SUNSET',304,166,10,'#b4b4a4','right',false);tx(fmt(D.ss),304,181,14,'#fff','right');
+  tx(fmt(m),160,178,21,'#fff','center');                       // the clock sits under the horizon line, out of the sun's way
+  const dl2=D.ss-D.sr;tx('DAY LENGTH '+Math.floor(dl2/60)+'h '+String(Math.round(dl2%60)).padStart(2,'0')+'m',160,104,10,'#b4b4a4','center',false);
+  tx('DRAG THE SUN TO MOVE THE CLOCK',160,122,8,'#b4b4a4','center',false);
+ }else{
+  tx(dm(D.lat,'N','S'),12,70,34,'#ffffff');tx(dm(D.lon,'E','W'),12,114,34,'#ffffff');
+  tx('TZ  '+D.tz.replace(/_/g,' '),12,138,11,'#b4b4a4','left',false);tx('LOCAL  '+fmt(rm),12,156,15,'#fff');
+  const cx0=262,cy0=98;g2.strokeStyle='#b4b4a4';g2.lineWidth=1.5;[14,28,42].forEach(r=>{g2.beginPath();g2.arc(cx0,cy0,r,0,7);g2.stroke()});g2.beginPath();g2.moveTo(cx0-50,cy0);g2.lineTo(cx0+50,cy0);g2.moveTo(cx0,cy0-50);g2.lineTo(cx0,cy0+50);g2.stroke();
+  if(Math.floor(performance.now()/500)%2){g2.fillStyle='#f27a82';g2.beginPath();g2.arc(cx0,cy0,5,0,7);g2.fill()}tx('● FIX',cx0,cy0+60,11,'#f27a82','center',false);
+ }
+ g2.fillStyle='rgba(0,0,0,.55)';g2.fillRect(0,184,320,16);
+ tx('● '+D.name.toUpperCase().slice(0,26),24,196,10,'#b4b4a4','left',false);
+ if(sunBall){g2.lineWidth=3;g2.strokeStyle='#171814';g2.fillStyle=sunDim?'#9a9a90':'#eae9e8';g2.beginPath();g2.arc(sunBall[0],sunBall[1],9,0,7);g2.stroke();g2.fill()}   // the sun dot is drawn last, on top of everything
+}
+function setPage(n,user,quiet){if(DANCE.on)endDance();page=(n+PAGES.length)%PAGES.length;if(user){auto=false;lastUser=Date.now()}
+ [...$('tabs').children].forEach((b,i)=>b.classList.toggle('on',i===page));
+ hud();drawLCD()}
+PAGES.forEach((p,i)=>{const b=document.createElement('button');b.type='button';b.className='tab';b.textContent=p.n;b.setAttribute('aria-label',p.n+' page');b.onclick=()=>setPage(i,true);$('tabs').append(b)});
+$('pl').onclick=()=>setPage(page-1,true);$('pn').onclick=()=>setPage(page+1,true);
+let sx0=0,dragging=false,dragMoved=false;
+const lcdPt=e=>{const r=lcd.getBoundingClientRect();return[(e.clientX-r.left)/r.width*320,(e.clientY-r.top)/r.height*200]};
+const sunPos=f=>[160-115*Math.cos(Math.PI*f),138-82*Math.sin(Math.PI*f)];   // the arch: centered at (160,138), 115 wide, 82 tall
+function moveSun(p){let a=Math.atan2((138-p[1])/82,(160-p[0])/115);if(a<-Math.PI/2)a+=2*Math.PI;ovr=minFromF(clamp(a/Math.PI,-.14,1.14));drawLCD()}
+lcd.addEventListener('pointerdown',e=>{sx0=e.clientX;dragMoved=false;if(DANCE.on){dragMoved=true;endDance();return}
+ if(page===3){const p=lcdPt(e);
+  const q=sunPos(clamp(curSunF(),0,1)),s=[q[0],Math.min(q[1],136)];
+  if(Math.hypot(p[0]-s[0],p[1]-s[1])<24){dragging=true;dragMoved=true;auto=false;lastUser=Date.now();lcd.setPointerCapture(e.pointerId);moveSun(p)}}});
+lcd.addEventListener('pointermove',e=>{if(dragging)moveSun(lcdPt(e))});
+lcd.addEventListener('pointercancel',()=>{dragging=false});
+lcd.addEventListener('pointerup',e=>{if(dragging){dragging=false;return}if(dragMoved)return;const dx=e.clientX-sx0;setPage(page+(Math.abs(dx)<20?1:dx<0?1:-1),true)});
+$('gps').addEventListener('wheel',e=>{e.preventDefault();setPage(page+(e.deltaY>0?1:-1),true)},{passive:false});
+addEventListener('keydown',e=>{if(e.target.tagName==='INPUT')return;if(e.key==='ArrowRight')setPage(page+1,true);else if(e.key==='ArrowLeft')setPage(page-1,true);});
+
+// ---------- status line + search ----------
+const FINE_DEFAULT='ESTIMATED · NOT LIVE · CHECK A BUOY BEFORE PADDLING OUT';let fineTimer;
+function say(msg){const el=$('fine');clearTimeout(fineTimer);el.textContent=msg||FINE_DEFAULT;el.classList.toggle('msg',!!msg);
+ if(msg&&msg.indexOf('LOOKING')<0)fineTimer=setTimeout(()=>say(null),6000)}
+function hud(){
+ 
+ $('code').textContent='SRF-'+String(Math.abs(Math.round(D.lat*100))).padStart(4,'0')+'-'+String(Math.abs(Math.round(D.lon*100))).padStart(5,'0');
+}
+const num=(v,d)=>Number.isFinite(+v)?+v:d;
+const hm=s=>{const r=/(\d{1,2}):(\d{2})/.exec(String(s));return r?+r[1]*60+ +r[2]:null};
+
+const SPOTS={pipeline:[21.665,-158.053,'PIPELINE, HAWAII'],'banzai pipeline':[21.665,-158.053,'PIPELINE, HAWAII'],'sunset beach':[21.678,-158.04,'SUNSET BEACH, HAWAII'],waimea:[21.64,-158.066,'WAIMEA BAY, HAWAII'],jaws:[20.945,-156.297,'JAWS, HAWAII'],peahi:[20.945,-156.297,'JAWS, HAWAII'],malibu:[34.036,-118.678,'MALIBU, CALIFORNIA'],trestles:[33.383,-117.594,'TRESTLES, CALIFORNIA'],rincon:[34.373,-119.476,'RINCON, CALIFORNIA'],mavericks:[37.495,-122.5,'MAVERICKS, CALIFORNIA'],uluwatu:[-8.829,115.088,'ULUWATU, BALI'],bali:[-8.829,115.088,'ULUWATU, BALI'],'bells beach':[-38.368,144.281,'BELLS BEACH, AUSTRALIA'],'snapper rocks':[-28.162,153.55,'SNAPPER ROCKS, AUSTRALIA'],teahupoo:[-17.847,-149.263,'TEAHUPOO, TAHITI'],'jeffreys bay':[-34.05,24.93,'JEFFREYS BAY, SOUTH AFRICA'],nazare:[39.602,-9.085,'NAZARE, PORTUGAL'],hossegor:[43.665,-1.442,'HOSSEGOR, FRANCE']};
+const pts=d=>['N','NNE','NE','ENE','E','ESE','SE','SSE','S','SSW','SW','WSW','W','WNW','NW','NNW'][Math.round(d/22.5)%16];
+async function getJ(u){const r=await fetch(u);if(!r.ok)throw new Error('http '+r.status);return r.json()}
+// real forecast data from Open-Meteo (free, no key): geocoding + marine (waves, tide height, water temp) + weather (sun, wind, air)
+async function liveLookup(v){
+ let lat,lon,name;const key=v.toLowerCase().replace(/[^a-z ]/g,' ').replace(/\s+/g,' ').trim();
+ if(SPOTS[key]){[lat,lon,name]=SPOTS[key]}
+ else{
+  const parts=v.split(',').map(s=>s.trim()),hint=(parts[1]||'').toLowerCase();
+  const g=await getJ('https://geocoding-api.open-meteo.com/v1/search?count=8&language=en&name='+encodeURIComponent(parts[0]));
+  const rs=g.results||[];if(!rs.length)return null;
+  const pk=(hint&&rs.find(x=>[x.admin1,x.country,x.country_code].some(s=>s&&s.toLowerCase().startsWith(hint))))||rs[0];
+  lat=pk.latitude;lon=pk.longitude;name=(pk.name+', '+(pk.admin1||pk.country||'')).toUpperCase();
+ }
+ const ll='latitude='+lat+'&longitude='+lon;
+ const [fc,mr]=await Promise.all([
+  getJ('https://api.open-meteo.com/v1/forecast?'+ll+'&daily=sunrise,sunset&current=temperature_2m,wind_speed_10m,wind_direction_10m&temperature_unit=fahrenheit&wind_speed_unit=mph&timezone=auto&forecast_days=1'),
+  getJ('https://marine-api.open-meteo.com/v1/marine?'+ll+'&hourly=wave_height,wave_period,wave_direction,sea_level_height_msl,sea_surface_temperature&timezone=auto&past_days=1&forecast_days=2')]);
+ const h=mr.hourly,tz=fc.timezone,nowH=+new Intl.DateTimeFormat('en-US',{timeZone:tz,hour:'numeric',hour12:false}).format(new Date())%24,ci=24+nowH;
+ const FT=3.28084,wv=h.wave_height.slice(24,48).filter(x=>x!=null);
+ if(!wv.length)throw new Error('no waves here');
+ const sl=h.sea_level_height_msl||[],vals=sl.filter(x=>x!=null);
+ if(vals.length<30)throw new Error('no tides');
+ const base=Math.min(...vals),tides=[];
+ for(let i=1;i<sl.length-1;i++){const a=sl[i-1],b=sl[i],c=sl[i+1];if(a==null||b==null||c==null)continue;
+  const m=(i-24)*60;if(m<-360||m>1800)continue;
+  if(b>a&&b>=c)tides.push({t:'high',min:m,ft:+((b-base)*FT+.3).toFixed(1)});
+  else if(b<a&&b<=c)tides.push({t:'low',min:m,ft:+((b-base)*FT+.3).toFixed(1)})}
+ if(tides.length<2)throw new Error('no tides');
+ const sr=hm(fc.daily.sunrise[0]),ss=hm(fc.daily.sunset[0]);if(!sr||!ss)throw new Error('no sun');
+ const sst=h.sea_surface_temperature[ci];
+ return{name:name.slice(0,40),tz,lat,lon,sr,ss,w:[+(Math.min(...wv)*FT).toFixed(1),+(Math.max(...wv)*FT).toFixed(1)],per:Math.round(h.wave_period[ci]||10),dir:pts(h.wave_direction[ci]||0),
+  mph:Math.round(fc.current.wind_speed_10m),wdir:pts(fc.current.wind_direction_10m),air:Math.round(fc.current.temperature_2m),water:sst!=null?Math.round(sst*9/5+32):60,tides,est:false}}
+async function sampleLookup(v){
+  const sample=window.claude?await claude.use('sample'):null;
+  if(!sample)return null;
+  const today=new Date().toISOString().slice(0,10);
+  const r=await sample.json('You are a surf-report estimator. Spot or area: "'+v+'". Today is '+today+'. You have no live data, so give your best seasonal and geographic estimate of plausible conditions today. Reply with ONLY JSON, no markdown: {"name":"BEACH, REGION","lat":n,"lon":n,"tz":"IANA timezone","sunrise":"HH:MM","sunset":"HH:MM","waveFt":[min,max],"periodSec":n,"swellDir":"e.g. WNW","windMph":n,"windDir":"e.g. NE","airF":n,"waterF":n,"tides":[{"type":"high|low","min":minutes after local midnight (may be negative or above 1440),"ft":n}]}. Sunrise/sunset are local 24h clock for today. Tides: 5–6 alternating events covering from before 00:00 to after 24:00, sorted by min.');
+  const tides=(r.tides||[]).map(t=>({t:t.type==='high'?'high':'low',min:num(t.min,NaN),ft:num(t.ft,NaN)})).filter(t=>isFinite(t.min)&&isFinite(t.ft)).sort((a,b)=>a.min-b.min);
+  const sr=hm(r.sunrise),ss=hm(r.sunset);
+  if(!sr||!ss||tides.length<2||!Array.isArray(r.waveFt))throw new Error('bad');
+  try{new Intl.DateTimeFormat('en-US',{timeZone:r.tz})}catch(_){throw new Error('tz')}
+  return {name:String(r.name||v).slice(0,40),tz:r.tz,lat:num(r.lat,0),lon:num(r.lon,0),sr,ss,w:[num(r.waveFt[0],1),num(r.waveFt[1],num(r.waveFt[0],1))],per:num(r.periodSec,10),dir:String(r.swellDir||'').slice(0,4),
+   mph:num(r.windMph,5),wdir:String(r.windDir||'').slice(0,4),air:num(r.airF,65),water:num(r.waterF,60),tides,est:true};
+}
+$('f').addEventListener('submit',async e=>{
+ e.preventDefault();let v=$('q').value.trim();
+ if(!v){ // empty box: GO picks a famous spot at random (never the one already showing)
+  const L=[...new Map(Object.entries(SPOTS).map(([k,s])=>[s[2],[k,s[2]]])).values()].filter(s=>s[1]!==String(D.name).toUpperCase());
+  const s=L[Math.floor(Math.random()*L.length)];v=s[0];$('q').value=s[1]}
+ const go=$('go');go.disabled=true;say('LOOKING UP THE SWELL…');
+ try{
+  let nd=null;
+  try{nd=await liveLookup(v)}catch(err){console.warn(err)}
+  if(!nd)nd=await sampleLookup(v);
+  if(!nd){say('COULDN’T FIND THAT SPOT. TRY ANOTHER.');return}
+  D=nd;
+  ovr=D.sr;
+  setPage(0,false);say(null);
+ }catch(err){say(err&&err.code==='not_granted'?'PERMISSION NEEDED TO LOOK UP BEACHES.':'COULDN’T READ THAT SWELL. TRY ANOTHER SPOT.')}
+ finally{go.disabled=false}
+});
+
+// ---------- the page background: blue gradient waves ----------
+// The blue is the wave. It heaves up and down (no rolling). Higher tide = the blue rises. The flat pole on the left
+// stands on the bottom of the waves (0 ft) and reads the wave height: the top of
+// the blue is the wave height on the pole.
+const bg=$('c'),bx=bg.getContext('2d'),sealc=$('sealc'),dc=sealc.getContext('2d');let waterTopY=0;
+function fitBG(){const d=Math.min(2,devicePixelRatio||1);for(const c of[bg,sealc]){c.width=innerWidth*d;c.height=innerHeight*d}bx.setTransform(d,0,0,d,0,0);dc.setTransform(d,0,0,d,0,0)}
+const POLE_RES=76;   // space kept free on the left so the pole is never covered
+function fitGps(){const W=innerWidth,H=innerHeight,base=Math.max(.4,Math.min(1.8,(H-24)/312,(W-24-POLE_RES)/460)),k=Math.min(base,Math.max(.62,.75*base)),gw=460*k;   // the GPS is 75% of the biggest size that fits (but never too small on a phone)
+ document.querySelector('.stage').style.paddingLeft=Math.max(12,2*POLE_RES-(W-12-gw))+'px';
+ document.querySelector('.gpsbox').style.setProperty('--k',k)}
+addEventListener('resize',()=>{fitBG();fitGps()});fitBG();fitGps();
+function drawPole(W,H,zeroY,ppf,waveFt){
+ const x=18,w=14,maxFt=Math.max(2,Math.min(16,Math.floor((zeroY-64)/ppf))),top=zeroY-maxFt*ppf;
+ bx.lineJoin='round';
+ for(let ft=0;ft<maxFt;ft++){bx.fillStyle=ft%2?'#26261f':'#eae9e8';bx.fillRect(x,zeroY-(ft+1)*ppf,w,ppf)}
+ bx.strokeStyle='#26261f';bx.lineWidth=2;bx.strokeRect(x,top,w,maxFt*ppf);
+ bx.font='800 11px "Inter Tight","Helvetica Neue",Arial,sans-serif';bx.textBaseline='middle';bx.textAlign='left';
+ for(let ft=0;ft<=maxFt;ft++){const y=zeroY-ft*ppf;bx.beginPath();bx.moveTo(x+w,y);bx.lineTo(x+w+(ft%2?4:8),y);bx.stroke();
+  if(ft%2===0){const t=ft===0?'0 FT':String(ft);bx.lineWidth=3;bx.strokeStyle='rgba(234,233,232,.9)';bx.strokeText(t,x+w+12,y);bx.fillStyle='#26261f';bx.fillText(t,x+w+12,y);bx.lineWidth=2;bx.strokeStyle='#26261f'}}
+ // pink marker on the left of the pole at the current top of the blue (the wave height)
+ const my=zeroY-waveFt*ppf;bx.fillStyle='#f27a82';bx.beginPath();bx.moveTo(1,my-7);bx.lineTo(1,my+7);bx.lineTo(x,my);bx.closePath();bx.fill();bx.stroke();
+ // the reading, above the pole
+ bx.fillStyle='#1f4ef5';bx.fillRect(6,top-54,58,32);bx.strokeRect(6,top-54,58,32);
+ bx.fillStyle='#fff';bx.textAlign='center';bx.font='800 9px "Inter Tight",Arial,sans-serif';bx.fillText('WAVE',35,top-45);
+ bx.font='800 13px "Inter Tight",Arial,sans-serif';bx.fillText(waveFt.toFixed(1)+' FT',35,top-31);bx.textAlign='left'}
+function drawBG(time){
+ const T=time/1000,W=innerWidth,H=innerHeight,ts=tideState(realMin());
+ let lo=Math.min(D.w[0],D.w[1]),hi=Math.max(D.w[0],D.w[1]);if(hi-lo<.5){lo=Math.max(0,lo-.25);hi=hi+.25}
+ // the whole blue slowly rises and falls between the low and high wave height (no rolling waves)
+ const waveFt=lo+(hi-lo)*(.5+.5*Math.sin(T*6.2832/Math.max(8,D.per)));
+ const ppf=Math.min(H*.045,H*.31/hi);                    // pixels per foot (the pole uses the same scale)
+ const zeroY=H*(.8-.44*ts.lvl);                          // 0 ft on the pole: higher tide = higher blue
+ const topY=zeroY-waveFt*ppf;                            // the top of the blue = the wave height
+ waterTopY=topY;
+ const sk=skyAt(curSunF());let g=bx.createLinearGradient(0,0,0,H);g.addColorStop(0,'rgb('+sk[0].map(Math.round)+')');g.addColorStop(1,'rgb('+sk[1].map(Math.round)+')');bx.fillStyle=g;bx.fillRect(0,0,W,H);
+ g=bx.createLinearGradient(0,topY,0,H);g.addColorStop(0,'#5a7fff');g.addColorStop(.35,'#1f4ef5');g.addColorStop(1,'#0a2a9a');
+ bx.fillStyle=g;bx.fillRect(0,topY,W,H-topY+1);
+ drawPole(W,H,zeroY,ppf,waveFt);
+}
+// ---------- the angry seal ----------
+// Every so often it leaps out of the water, hangs on the top edge of the GPS and glares at you,
+// then jumps back into the water. Click a logo to call it. Gray, with whiskers and the angry boy's face.
+const SGRAY='#7e8087',SDARK='#2f3035',WHISK='#26261f';
+const SEAL_FIRST_SECONDS=30,SEAL_EVERY_SECONDS=34,JUMP_IN=1.9,HANG=4.6,JUMP_OUT=1.9;
+const SEAL={on:false,t0:0,next:SEAL_FIRST_SECONDS+Math.random()*15,side:1,hx:0,ax:0,ex:0,k:1};
+const dRng=(()=>{let q=5;return()=>(q=(q*16807)%2147483647)/2147483647})();
+const SPECK=Array.from({length:90},()=>{const a=dRng()*6.283,r=Math.sqrt(dRng())*.14;return[.34+Math.cos(a)*r,-.9+Math.sin(a)*r*.9,dRng()<.5]});
+// side view, as [along, up/down] points: a plump seal with a rounded head and fan-shaped back flippers
+const SBODY=[[1.65,.06],[1.5,-.14],[1.25,-.32],[.9,-.42],[.5,-.5],[0,-.58],[-.6,-.55],[-1.2,-.42],[-1.7,-.22],[-2,-.1],[-2.45,-.38],[-2.55,-.08],[-2.45,.22],[-2,.12],[-1.7,.22],[-1.2,.42],[-.6,.55],[0,.6],[.6,.55],[1,.42],[1.3,.25],[1.5,.17]];
+const SFLIP=[[.55,.4],[.25,.84],[.05,.74],[.2,.38]];
+function bendPt(u,v,b){if(Math.abs(b)<.01)return[u,v];const a=b*u;return[Math.sin(a)/b-v*Math.sin(a),(1-Math.cos(a))/b+v*Math.cos(a)]}
+function pathOf(pts,b){const p=new Path2D();for(let i=0;i<pts.length;i++){const a=pts[i],c=pts[(i+1)%pts.length];
+ for(let s=0;s<5;s++){const q=bendPt(a[0]+(c[0]-a[0])*s/5,a[1]+(c[1]-a[1])*s/5,b);if(i===0&&s===0)p.moveTo(q[0],q[1]);else p.lineTo(q[0],q[1])}}p.closePath();return p}
+const dot=(x,y,r,c)=>{dc.fillStyle=c;dc.beginPath();dc.arc(x,y,r,0,6.2832);dc.fill()};
+function drawFly(x,y,ang,flip,U,b){   // side view, only the part above the water is drawn
+ dc.save();dc.beginPath();dc.rect(0,0,innerWidth,waterTopY);dc.clip();
+ dc.translate(x,y);dc.scale(flip,1);dc.rotate(ang);dc.scale(U,U);
+ const ps=[SBODY,SFLIP].map(p=>pathOf(p,b));
+ dc.lineJoin='round';dc.lineWidth=.1;dc.strokeStyle=SDARK;ps.forEach(p=>dc.stroke(p));dc.fillStyle=SGRAY;ps.forEach(p=>dc.fill(p));
+ dc.strokeStyle=WHISK;dc.lineWidth=.035;dc.lineCap='round';                                              // whiskers
+ for(const w of[[1.55,.1,2.05,-.02],[1.55,.14,2.1,.14],[1.52,.18,2,.3],[1.5,.2,1.9,.42]]){const p=bendPt(w[0],w[1],b),q=bendPt(w[2],w[3],b);dc.beginPath();dc.moveTo(p[0],p[1]);dc.lineTo(q[0],q[1]);dc.stroke()}
+ const e=bendPt(1,-.14,b),b1=bendPt(.68,-.36,b),b2=bendPt(1.25,-.2,b),n=bendPt(1.6,.02,b);                // angry eyebrow, eye, nose
+ dc.strokeStyle='#fff';dc.lineWidth=.08;dc.beginPath();dc.moveTo(b1[0],b1[1]);dc.lineTo(b2[0],b2[1]);dc.stroke();
+ dot(e[0],e[1],.07,'#fff');dot(n[0],n[1],.05,'#fff');dc.restore()}
+// front view: head peeking over the top edge of the GPS, flippers gripping it
+function drawHang(cx,top,R,sx,sy,T){
+ const place=()=>{dc.translate(cx,top);dc.scale(sx,sy)},cy=-R-.3*R;                  // cy = where the head is centered
+ const head=new Path2D(),muzzle=new Path2D(),body=new Path2D();head.arc(0,cy,R,0,6.2832);muzzle.ellipse(0,cy+.62*R,.46*R,.3*R,0,0,6.2832);body.ellipse(0,-.1*R,.86*R,.85*R,0,0,6.2832);
+ dc.save();dc.beginPath();dc.rect(0,0,innerWidth,top+3);dc.clip();place();            // everything below the edge is hidden behind the GPS
+ dc.lineJoin='round';dc.lineWidth=.07*R;dc.strokeStyle=SDARK;[body,head,muzzle].forEach(p=>dc.stroke(p));dc.fillStyle=SGRAY;[body,head,muzzle].forEach(p=>dc.fill(p));
+ for(const p of SPECK)dot(p[0]*R,cy+p[1]*R,.013*R,p[2]?'#b4303c':'#f27a82');                              // the red spray-paint bump from the logo
+ dc.strokeStyle=WHISK;dc.lineWidth=.03*R;dc.lineCap='round';                                              // whiskers
+ for(const m of[-1,1])for(let j=0;j<3;j++){dc.beginPath();dc.moveTo(m*.3*R,cy+(.54+j*.07)*R);dc.lineTo(m*1.18*R,cy+(.36+j*.24)*R);dc.stroke()}
+ const tw=Math.sin(T*11)*.012*R;                                                                          // eyebrows twitch
+ dc.strokeStyle='#fff';dc.lineWidth=.06*R;
+ for(const m of[-1,1]){dc.beginPath();dc.moveTo(m*.6*R,cy-.45*R+tw);dc.lineTo(m*.22*R,cy-.08*R-tw);dc.stroke();dot(m*.46*R,cy-.1*R,.065*R,'#fff')}
+ dot(0,cy+.3*R,.055*R,'#fff');dot(0,cy+.72*R,.055*R,'#fff');dc.restore();                                // nose and mouth dots
+ dc.save();place();dc.lineWidth=.06*R;                                                                    // flippers gripping the edge
+ for(const m of[-1,1]){dc.beginPath();dc.ellipse(m*1.1*R,-.05*R,.46*R,.17*R,m*.3,0,6.2832);dc.strokeStyle=SDARK;dc.stroke();dc.fillStyle=SGRAY;dc.fill()}
+ dc.restore()}
+function splash(x,age){if(age<0||age>.8)return;dc.fillStyle='rgba(255,255,255,'+(1-age/.8)+')';
+ for(let i=0;i<22;i++){const a=(i/22)*Math.PI+Math.PI*1.0,sp=60+(i%5)*28;dc.beginPath();dc.arc(x+Math.cos(a)*sp*age*1.1,waterTopY+Math.sin(a)*sp*age+260*age*age,2,0,6.2832);dc.fill()}}
+// ---------- blue rain, now and then ----------
+const RAIN={drops:Array.from({length:260},()=>({x:Math.random(),y:Math.random(),len:14+Math.random()*18,v:650+Math.random()*450})),on:false,t0:0,dur:0,next:12,last:0};
+function rainTick(T,W,H){
+ const dt=Math.min(.1,Math.max(0,T-RAIN.last));RAIN.last=T;
+ if(!RAIN.on&&T>=RAIN.next){RAIN.on=true;RAIN.t0=T;RAIN.dur=9+Math.random()*10}
+ if(!RAIN.on)return;
+ const t=T-RAIN.t0;
+ if(t>RAIN.dur){RAIN.on=false;RAIN.next=T+22+Math.random()*30;return}
+ const k=Math.max(0,Math.min(1,t/2.5,(RAIN.dur-t)/2.5));                  // the rain fades in and out
+ dc.strokeStyle='rgba(31,78,245,'+(.85*k)+')';dc.lineWidth=2;dc.lineCap='round';dc.beginPath();
+ for(let i=0,n=Math.ceil(RAIN.drops.length*k);i<n;i++){const d=RAIN.drops[i];d.y+=d.v*dt/H;if(d.y>1.05){d.y=-.05;d.x=Math.random()}
+  const x=d.x*W,y=d.y*H;dc.moveTo(x,y);dc.lineTo(x-d.len*.18,y+d.len)}
+ dc.stroke()}
+function sealTick(T){
+ dc.clearRect(0,0,innerWidth,innerHeight);rainTick(T,innerWidth,innerHeight);
+ const r=document.querySelector('.gps').getBoundingClientRect(),W=innerWidth;
+ if(!SEAL.on){if(T<SEAL.next||r.top<50||DANCE.on)return;
+  const k=r.width/460;Object.assign(SEAL,{on:true,t0:T,k,side:Math.random()<.5?-1:1});
+  SEAL.hx=r.left+r.width*(.22+.3*Math.random());
+  const far=r.width*.3,near=r.width*.18,clampX=v=>Math.max(30,Math.min(W-30,v));
+  SEAL.ax=clampX(SEAL.side<0?r.left-near:r.right+near);SEAL.ex=clampX(SEAL.side<0?r.right+far:r.left-far)}
+ const t=T-SEAL.t0,k=SEAL.k,top=r.top,R=Math.min(34*k,(top-6)/2.5),U=24*k,delta=Math.max(40,waterTopY-top);
+ if(t<JUMP_IN){                                   // 1. leaps out of the water towards the GPS
+  const u=t/JUMP_IN,Hh=Math.max(80*k,.3*delta),x=SEAL.ax+(SEAL.hx-SEAL.ax)*u,y=waterTopY+(top-waterTopY)*u-4*Hh*u*(1-u);
+  const dx=SEAL.hx-SEAL.ax,dy=(top-waterTopY)-4*Hh*(1-2*u);
+  drawFly(x,y,Math.atan2(dy,Math.abs(dx)),dx>=0?1:-1,U,.4*Math.sin(Math.PI*u)+.08);splash(SEAL.ax,t-.2)
+ }else if(t<JUMP_IN+HANG){                        // 2. hangs on the GPS and glares at you
+  const h=t-JUMP_IN,pop=Math.min(1,h/.3),back=Math.max(0,(h-(HANG-.5))/.5);
+  let sc=1+Math.sin(pop*Math.PI)*.18*(1-pop*.3);const sx=Math.min(1,.7+.3*pop)*sc*(1+back*.05),sy=sc*(1-back*.1);
+  const shake=h>HANG-1.2?Math.sin(T*45)*1.8*k:0;
+  drawHang(SEAL.hx+shake,top+Math.sin(T*2)*R*.012,R,sx,sy,T)
+ }else if(t<JUMP_IN+HANG+JUMP_OUT){               // 3. jumps back into the water
+  const u=(t-JUMP_IN-HANG)/JUMP_OUT,Hh=Math.max(100*k,.55*delta),x=SEAL.hx+(SEAL.ex-SEAL.hx)*u,y=top+(waterTopY-top)*u-4*Hh*u*(1-u);
+  const dx=SEAL.ex-SEAL.hx,dy=(waterTopY-top)-4*Hh*(1-2*u);
+  drawFly(x,y,Math.atan2(dy,Math.abs(dx)),dx>=0?1:-1,U,.4*Math.sin(Math.PI*u)+.08);splash(SEAL.ex,(t-JUMP_IN-HANG)-JUMP_OUT*.82)
+ }else{SEAL.on=false;SEAL.next=T+SEAL_EVERY_SECONDS+Math.random()*12}
+}
+document.querySelectorAll('.logo').forEach(l=>{l.style.cursor='pointer';l.addEventListener('click',()=>{if(!SEAL.on)SEAL.next=0})});
+// ---------- click the LOOK UPSET sticker: the GPS screen goes black and the seal and the bonked boy waltz on it ----------
+const DANCE_SECONDS=10,DANCE={on:false,t0:0};
+const dd=g2;const BBLUE='#1f4ef5',BDARK='#10267f';                       // the dance is drawn on the GPS screen itself
+function startDance(){if(DANCE.on)return;DANCE.on=true;DANCE.t0=performance.now()/1000;SEAL.on=false;dc.clearRect(0,0,innerWidth,innerHeight)}   // the seal stops jumping
+function endDance(){if(!DANCE.on)return;DANCE.on=false;SEAL.next=performance.now()/1000+4;drawLCD()}                                             // the seal starts jumping again a few seconds later
+const ddot=(x,y,r,c)=>{dd.fillStyle=c;dd.beginPath();dd.arc(x,y,r,0,6.2832);dd.fill()};
+function dstar(x,y,r){dd.fillStyle='#f27a82';dd.beginPath();for(let i=0;i<8;i++){const a=i*Math.PI/4,q=i%2?r*.4:r;dd.lineTo(x+Math.cos(a)*q,y+Math.sin(a)*q)}dd.closePath();dd.fill()}
+function dface(S,hy,noseY,mouthY){                                // the angry face, same as the logo
+ dd.strokeStyle='#fff';dd.lineWidth=.06*S;dd.lineCap='round';
+ for(const m of[-1,1]){dd.beginPath();dd.moveTo(m*.6*S,hy-.45*S);dd.lineTo(m*.22*S,hy-.08*S);dd.stroke();ddot(m*.46*S,hy-.1*S,.065*S,'#fff')}
+ ddot(0,noseY,.055*S,'#fff');ddot(0,mouthY,.055*S,'#fff')}
+function dancer(kind,x,y,S,tilt){                                  // origin = the feet. Feet, round body, head.
+ const seal=kind==='seal',fill=seal?SGRAY:BBLUE,edge=seal?SDARK:BDARK,hy=-2.75*S;
+ dd.save();dd.translate(x,y);dd.rotate(tilt);dd.lineJoin='round';dd.lineWidth=.07*S;dd.strokeStyle=edge;dd.fillStyle=fill;
+ for(const m of[-1,1]){dd.beginPath();dd.ellipse(m*.5*S,-.12*S,.34*S,.17*S,0,0,6.2832);dd.stroke();dd.fill()}
+ dd.beginPath();dd.ellipse(0,-1.15*S,.95*S,1.1*S,0,0,6.2832);dd.stroke();dd.fill();
+ if(seal){
+  const head=new Path2D(),mz=new Path2D();head.arc(0,hy,S,0,6.2832);mz.ellipse(0,hy+.62*S,.46*S,.3*S,0,0,6.2832);
+  dd.stroke(head);dd.stroke(mz);dd.fill(head);dd.fill(mz);
+  for(const p of SPECK)ddot(p[0]*S,hy+p[1]*S,.013*S,p[2]?'#b4303c':'#f27a82');
+  dd.strokeStyle='#e6e6e2';dd.lineWidth=.04*S;dd.lineCap='round';
+  for(const m of[-1,1])for(let j=0;j<3;j++){dd.beginPath();dd.moveTo(m*.3*S,hy+(.54+j*.07)*S);dd.lineTo(m*1.18*S,hy+(.36+j*.24)*S);dd.stroke()}
+  dface(S,hy,hy+.3*S,hy+.72*S)
+ }else{
+  for(const m of[-1,1]){dd.beginPath();dd.ellipse(m*1.02*S,hy+.05*S,.24*S,.32*S,0,0,6.2832);dd.stroke();dd.fill()}
+  dd.beginPath();dd.arc(0,hy,S,0,6.2832);dd.stroke();dd.fill();
+  dd.beginPath();dd.arc(.5*S,hy-.9*S,.17*S,0,6.2832);dd.stroke();dd.fill();                       // the bonked bump
+  dd.fillStyle=BBLUE;dd.beginPath();dd.arc(.5*S,hy-.9*S,.15*S,0,6.2832);dd.fill();
+  for(const p of SPECK)ddot(.5*S+(p[0]-.34)*S*1.1,hy-.9*S+(p[1]+.9)*S*1.1,.012*S,p[2]?'#b4303c':'#f27a82');
+  dface(S,hy,hy+.2*S,hy+.52*S)}
+ dd.restore()}
+function danceTick(T){
+ if(!DANCE.on)return;
+ const tt=T-DANCE.t0;if(tt>=DANCE_SECONDS){endDance();return}
+ dd.setTransform(2,0,0,2,0,0);dd.fillStyle='#000';dd.fillRect(0,0,320,200);                       // the screen goes black
+ dd.globalAlpha=Math.max(0,Math.min(1,tt/.5,(DANCE_SECONDS-tt)/.5));                                // dancers fade in and out
+ const S=21,sep=1.5*S;
+ const b=(tt/.6667)%3,hop=(.5-.5*Math.cos(2*Math.PI*b/3))*.22*S;   // ballroom waltz: 3 beats, down on 1, rising on 2 and 3
+ const th=2*Math.PI*tt/4,phi=2*Math.PI*tt/DANCE_SECONDS;           // they turn around each other every 4s while drifting around the floor
+ const cx=160+48*Math.sin(phi),cy=166+8*(1-Math.cos(phi))/2;
+ const sA=1+.14*Math.sin(th),sB=1-.14*Math.sin(th);
+ const ax=cx-sep*Math.cos(th),bx2=cx+sep*Math.cos(th),ay=cy+.35*S*Math.sin(th)-hop,by=cy-.35*S*Math.sin(th)-hop;
+ dd.fillStyle='#161616';dd.beginPath();dd.ellipse(cx,cy+.15*S,2.9*S,.5*S,0,0,6.2832);dd.fill();   // floor shadow
+ const sway=.1*Math.sin(2*Math.PI*b/3),order=Math.sin(th)>0?[['boy',bx2,by,sB,-sway],['seal',ax,ay,sA,sway]]:[['seal',ax,ay,sA,sway],['boy',bx2,by,sB,-sway]];
+ for(const d of order)dancer(d[0],d[1],d[2],S*d[3],d[4]+.05*Math.cos(th));
+ const hx=bx2,hyy=by-3.9*S*sB;                              // dizzy stars circling the boy's bonked head
+ for(let i=0;i<3;i++){const a=tt*3.5+i*2.094;dstar(hx+Math.cos(a)*1.4*S*sB,hyy+Math.sin(a)*.38*S*sB,.16*S)}
+ dd.globalAlpha=1
+}
+$('src').style.cursor='pointer';$('src').title='click me';$('src').addEventListener('click',startDance);
+let lastDraw=0;(function loop(t){requestAnimationFrame(loop);if(t-lastDraw<33)return;lastDraw=t;drawBG(t);sealTick(t/1000);danceTick(t/1000)})(0);
+setInterval(hud,1000);
+// the clock runs on its own (the sun dot and the sky move with it). It pauses while you drag the sun, then carries on from where you drop it.
+setInterval(()=>{if(ovr!=null&&!dragging&&CLOCK_SPEED)ovr=(ovr+CLOCK_SPEED*.25/60)%1440},250);
+setInterval(drawLCD,500);
+setPage(0,false);
+(document.fonts&&document.fonts.ready||Promise.resolve()).then(drawLCD);
+</script>
+</body></html>
